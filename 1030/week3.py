@@ -1,0 +1,5 @@
+animal=input("ユーザーにカンマ区切りで単語を小文字で入力")
+ani=animal.split(",")
+# print(ani)
+ani.sort()
+print(ani)
